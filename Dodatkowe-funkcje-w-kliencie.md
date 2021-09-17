@@ -1,5 +1,5 @@
 ## Obsługa nowej linii
-W kliencie HackShield zostało wprowadzone obsługiwanie większej liczby linii.
+W kliencie HackShield zostało wprowadzone obsługiwanie większej liczby linii (obsługa znaku `\n`).
 Elementy klienta, które to wspierają:
 - Subtitle
 - ActionBar
